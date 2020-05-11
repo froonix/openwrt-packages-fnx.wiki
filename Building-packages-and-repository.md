@@ -5,7 +5,7 @@ make menuconfig # select package(s)
 make package/<PACKAGENAME>/compile
 ```
 
-You can find the binary package(s) in `bin/packages/*/froonix/*.ipk`!
+You can find the binary package(s) in `bin/packages/*/froonix/*.ipk`
 
 Repository
 ==========
@@ -13,4 +13,4 @@ Repository
 make package/index
 ```
 
-You can find the repository in `bin/packages/*/froonix`!
+You can find the repository in `bin/packages/*/froonix`
