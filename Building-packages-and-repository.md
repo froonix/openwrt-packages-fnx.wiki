@@ -1,3 +1,5 @@
+Prerequisites: [Using the source feed](Using-the-source-feed)
+
 Package
 =======
 ```bash
